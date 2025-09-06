@@ -1,4 +1,4 @@
-<h1 align="center">Oi 👋, Eu sou o William</h1>
+<h1 align="center">Olá! Eu sou o William👋</h1>
 <h3 align="center">Transformando dados em resultados!</h3>
 
 <!--- 🔭 Atualmente estou trabalhando com análise de dados [Gerando valor com dados](https://www.preditiva.ai/t)-->
